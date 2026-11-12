@@ -1,53 +1,136 @@
-# Hi there 👋
+# Hi there, I'm Vasyl Semiuk 👋
 
-## About Me
-DevOps engineer with 4 years of experience. I possess a wide range of knowledge and skills in automation, containerization, and infrastructure setup. I am eager to continue growing and applying my expertise in exciting projects.
+### DevOps Engineer | Cloud Infrastructure | Platform Engineering | Backend Developer
 
-## Work Experience
+📍 Barcelona, Spain  
+💻 6+ years of professional experience  
+🚀 Passionate about automation, scalable infrastructure, and building reliable systems
 
-**DevOps Engineer**  
-*Softlike*  
-_June 2020 - June 2024_
+## 👨‍💻 About Me
 
-- Automated processes using Ansible and Terraform
-- Containerized applications with Docker and Kubernetes
-- Set up CI/CD pipelines with GitLab CI/CD, GitHub Actions, CircleCI
-- Monitored and observed systems with Prometheus and Grafana
-- Wrote scripts in Shell and Python
+I'm a **DevOps Engineer with over 6 years of experience** designing, deploying, automating, and maintaining production infrastructure.
+My expertise includes **AWS, Kubernetes, Terraform, CI/CD, Linux administration, cloud architecture, monitoring, and infrastructure security**.
+Beyond DevOps, I have hands-on experience in **backend development with Go, Python, and PHP**, allowing me to work across infrastructure and application layers.
+I enjoy solving complex infrastructure challenges, improving system performance, reducing operational costs, and building reliable platforms.
 
-**Freelance DevOps Engineer**  
-_Upwork, Freelancehunt_  
-_Current_
+## 💼 Professional Experience
 
-- Providing DevOps solutions for various clients
-- Automating infrastructure and deployment processes
-- Customizing CI/CD pipelines for diverse projects
-- Implementing monitoring and alerting systems
+### DevOps Engineer — Freelance
+**Upwork | Freelancehunt**  
+*2024 – Present*
 
-## Education
+- Design and maintain cloud and bare-metal production infrastructure.
+- Deploy and manage Kubernetes clusters (EKS, RKE2).
+- Automate infrastructure provisioning using Terraform and Ansible.
+- Build and optimize CI/CD pipelines with GitHub Actions and GitLab CI/CD.
+- Implement monitoring and centralized logging using Prometheus, Grafana, and Loki.
+- Manage AWS services including EC2, EKS, RDS, S3, CloudFront, and Elastic Beanstalk.
+- Improve infrastructure security, reliability, scalability, and cost efficiency.
+- Configure networking, reverse proxies, load balancing, VPNs, and SSL/TLS.
+- Implement database backups, recovery procedures, and infrastructure maintenance.
 
-**Software Development College**  
-_Associate Degree_
+### DevOps Engineer — Softlike
+*June 2020 – June 2024*
 
-## Courses
+- Automated server configuration and infrastructure provisioning with Ansible and Terraform.
+- Containerized applications using Docker and Kubernetes.
+- Developed CI/CD pipelines with GitLab CI/CD, GitHub Actions, and CircleCI.
+- Implemented infrastructure monitoring with Prometheus and Grafana.
+- Developed automation scripts using Bash and Python.
+- Managed Linux servers, networking, and application deployments.
 
-**DevOps Engineer Course**  
-*Softlike*
+## 🛠️ Technical Skills
 
-- After completing the course, I was offered a position at Softlike, where I worked for 4 years.
+**Cloud & Infrastructure**
+- AWS (EC2, EKS, ECS, RDS, S3, IAM, CloudFront, Elastic Beanstalk)
+- Hetzner Cloud & Dedicated Servers
+- Cloudflare
+- Linux Administration
 
-## Skills
+**Containers & Orchestration**
+- Docker, Docker Compose
+- Kubernetes, RKE2, EKS
+- Helm
+- LXC/LXD
 
-- **Containerization:** Docker, Kubernetes, LXC/LXD
-- **Automation:** Ansible, Terraform
-- **CI/CD:** GitLab CI/CD, GitHub Actions, CircleCI
-- **Monitoring:** Prometheus, Grafana
-- **Scripting:** Shell, Python
+**Infrastructure as Code & Automation**
+- Terraform
+- Ansible
+- Bash, Python
 
-## Contact
+**CI/CD**
+- GitHub Actions
+- GitLab CI/CD
+- CircleCI
+- AWS CodePipeline & CodeBuild
 
-[![GitHub](https://img.shields.io/badge/GitHub-404043?style=for-the-badge&logo=Github)](https://github.com/vasilsemuk) [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vasyl-semiuk/)  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vasilsemuk@gmail.com) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vasilsemiuk) [![Freelancehunt](https://img.shields.io/badge/frelancehunt-ffbb17?style=for-the-badge)](https://freelancehunt.com/freelancer/KillerLive2019.html) [![Upwork](https://img.shields.io/badge/upwork-108a00?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01501613468d898af3?mp_source=share)
+**Monitoring & Observability**
+- Prometheus
+- Grafana
+- Loki
+- Grafana Alloy
+- Alerting & Centralized Logging
 
+**Networking & Security**
+- Nginx, Traefik
+- TCP/IP, DNS, VPN, WireGuard
+- Firewalls, SSL/TLS
+- Reverse Proxies & Load Balancing
+
+**Programming & Backend**
+- Go (Golang)
+- Python
+- PHP / Laravel
+- JavaScript / TypeScript
+- React / Next.js
+
+**Databases & Messaging**
+- PostgreSQL
+- MySQL / MariaDB
+- MongoDB
+- Redis
+- RabbitMQ
+
+## 🚀 Personal Projects
+
+### CoreDesk — Business Management Platform
+A platform for task management, time tracking, file management, and invoicing.
+**Tech Stack:** Go, Next.js, MySQL, Redis, Docker
+
+### WatchTower — Infrastructure Monitoring Platform
+A monitoring platform focused on uptime checks, SSL certificate tracking, incident management, and public status pages.
+**Tech Stack:** Go, React, MongoDB, Redis, Traefik
+
+## 🎓 Education
+
+**Associate Degree — Software Development College**
+
+**DevOps Engineering Course — Softlike**
+
+After completing the DevOps course, I joined Softlike as a DevOps Engineer, where I worked for four years.
+
+## 🎯 Professional Interests
+
+- Cloud & Platform Engineering
+- Site Reliability Engineering (SRE)
+- Kubernetes & Cloud-Native Architecture
+- Infrastructure Automation
+- High Availability & Scalability
+- Security & Infrastructure Optimization
+- Backend Development
+
+## 📫 Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vasilsemuk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vasyl-semiuk/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vasilsemuk@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vasilsemiuk)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01501613468d898af3?mp_source=share)
+[![Freelancehunt](https://img.shields.io/badge/Freelancehunt-FFBB17?style=for-the-badge)](https://freelancehunt.com/freelancer/KillerLive2019.html)
+
+---
+
+*Building reliable infrastructure, automating everything possible, and continuously improving.* 🚀
 
 ---
 
